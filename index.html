@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM VALIDATION</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <main class="form-test col-6 mt-5">
+      <form class="row g-3" id="validate-form" action="https://formspree.io/f/xnneodlg" method="post">
+            <div class="col-md-6">
+              <label for="inputName4" class="form-label">Name</label>
+              <input type="text" name="Name" class="form-control" id="inputName4" />
+              <div class="alert-box">
+              <span id="nameErr" class="alert-box bg-danger-subtle" role="alert" style="visibility: hidden;"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="inputEmail4" class="form-label">Email</label>
+              <input type="email" name="E-mail" class="form-control" id="inputEmail4" />
+              <div class="alert-box">
+              <span id="emailErr" class="alert-box bg-danger-subtle" role="alert" style="visibility: hidden;"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+                <label for="inputPassword4" class="form-label">Password</label>
+                <div class="value d-flex p-1">
+                    <input type="password" name="Code" class="form-control" id="inputPassword4" data-bs-toggle="tooltip" data-bs-placement="top"
+                        data-bs-custom-class="custom-tooltip"
+                        data-bs-title= "!! password must contain one capital and small letter, one digit, one special character, minimum 8 characters"/>
+                        <button id="pasShow" class="ms-2 btn  mt-2"><i class="fa-regular fa-eye"></i></button>
+                </div>
+              <div class="alert-box">
+              <span id="passErr" class="alert-box bg-danger-subtle" role="alert" style="visibility: hidden;"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="inputPhone4" class="form-label">Phone</label>
+              <input type="tel" name="Phone" class="form-control" id="inputPhone4" />
+              <div class="alert-box">
+              <span id="phoneErr" class="alert-box bg-danger-subtle" role="alert" style="visibility: hidden;"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="inputCity" class="form-label">City</label>
+              <input type="text" name="City" class="form-control" id="inputCity" />
+              <div class="alert-box">
+              <span id="cityErr" class="alert-box bg-danger-subtle" role="alert" style="visibility: hidden;"></span>
+              </div>
+            </div>
+            </div>
+            <div id="status" class="alert alert-success" role="alert" style="width: fit-content; visibility: hidden;"></div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">Sign in</button>
+            </div>
+          </form>
+        </main>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
